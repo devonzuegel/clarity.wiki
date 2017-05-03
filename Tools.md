@@ -1,5 +1,9 @@
 This page outlines the purpose of major tools in our stack and explains those choices.
 
+- [Testing](#testing)
+  - [Jest](#jest) – test framework & runner
+  - [Nightmare](#nightmare) – functional test utility
+
 # Testing
 
 ## Jest
