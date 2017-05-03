@@ -1,10 +1,10 @@
-This page outlines the purpose of major tools in our stack and explains those choices.
-
 # Table of Contents
 
+This page describes the major tools in our stack and explains those choices.
+
 - [Testing](#testing)
-  - [Jest](#jest) – test framework & runner
-  - [Nightmare](#nightmare) – functional test utility
+    - [Jest](#jest) – test framework & runner
+    - [Nightmare](#nightmare) – functional test utility
 
 # Testing
 
